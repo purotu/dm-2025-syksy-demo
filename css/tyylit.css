@@ -1,0 +1,14 @@
+body {
+  background-color: rgb(247, 247, 187);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+  color: blue;
+}
+
+.reunaviiva {
+  border-style: dotted;
+  border-color: red;
+  border-width: 2px;
+}
